@@ -1,0 +1,49 @@
+.navbar-nav .nav-link {
+  font-weight: 500;
+  color: #000;
+  margin-right: 20px;
+}
+
+.navbar-nav .nav-link.active {
+  color: #006241;
+  border-bottom: 2px solid #006241;
+}
+
+.search-bar {
+  padding: 4px 8px;
+  margin-right: 80px;
+  width: 500px;
+}
+
+#userlogo {
+  margin-right: 100px;
+}
+
+#mainlogo {
+  margin-left: 90px;
+}
+
+.nav-item {
+  margin-left: 30px;
+}
+
+
+
+
+
+
+#reward {
+  background-color: rgb(30, 57, 50);
+}
+
+/* #car {
+  height: 300px;
+} */
+
+
+.drink-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+}

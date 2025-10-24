@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks Coffee Company</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+
+
+
+
+
+</head>
+
+<body>
+
+
+
+    <nav class="navbar navbar-expand-lg bg-white px-4 py-3 shadow-sm">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">
+                <img id="mainlogo" src="https://www.starbucks.in/assets/icon/logo.png" alt="Logo" width="40"
+                    height="40">
+            </a> 
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gift.html">Gift</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="order.html">Order</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Pay</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="store.html">Store</a>
+                    </li>
+                </ul>
+
+
+                <form class="d-flex me-3" role="search">
+                    <div class="input-group rounded-pill shadow-sm search-bar">
+                        <span class="input-group-text bg-white border-0">
+                            <img src="https://www.starbucks.in/assets/icon/search.svg" alt="Search" width="20">
+                        </span>
+                        <input type="search" class="form-control border-0"
+                            placeholder="Looking for something specific?" />
+                    </div>
+                </form>
+
+
+                <a href="#">
+                    <img id="userlogo" src="https://www.starbucks.in/assets/icon/account_thin.svg" alt="Profile"
+                        width="32" height="32">
+                </a>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Include Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Include Font Awesome for icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Starbucks Pay Section -->
+    <section style="background-color: #1e3932; padding: 2rem 1rem;">
+        <!-- Breadcrumb -->
+        <div class="bg-light py-2 px-3 text-sm mb-4">
+            <span class="text-dark">Home</span> &gt; <span class="fw-medium text-dark">Starbucks Pay</span>
+        </div>
+
+        <!-- Heading and Buttons -->
+        <div class="d-flex justify-content-between align-items-center mb-4 px-2 text-white">
+            <h2 class="h5 mb-0">My Starbucks Cards</h2>
+            <div>
+                <button class="btn btn-outline-light me-2 fw-semibold">My Starbucks Cards</button>
+                <button class="btn btn-success fw-semibold">Add Card</button>
+            </div>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="row g-4 justify-content-center">
+            <!-- Starbucks Card -->
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <img src="https://preprodtsbstorage.blob.core.windows.net/cms/uploads/c08a5364_1d63_4d53_8bba_6b95bd1b05fe_6_90ea914d7c.png"
+                        class="card-img-top" alt="Card Image">
+                    <div class="card-body">
+                        <h5 class="card-title mb-1">Aroma | *8785</h5>
+                        <p class="card-text fw-bold text-success fs-4 mb-1">₹0.00</p>
+                        <p class="card-text text-muted small">Updated at 03:39 PM on 22/07/2025</p>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <button class="btn btn-success btn-sm d-flex align-items-center">
+                                <i class="fas fa-plus me-2"></i> Load Card
+                            </button>
+                            <div class="text-muted">
+                                <i class="fas fa-sync-alt me-3 cursor-pointer"></i>
+                                <i class="fas fa-cog cursor-pointer"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add New Card -->
+            <div class="col-md-6">
+                <div class="card bg-light text-center py-5 px-4 h-100">
+                    <h5 class="card-title mb-4">Add new Starbucks card</h5>
+                    <button class="btn btn-dark d-flex align-items-center mx-auto">
+                        <i class="fas fa-plus me-2"></i> Add Card
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Barcode & Rewards Section -->
+    <section class="bg-white py-5">
+        <div class="container">
+
+            <!-- Tabs -->
+            <ul class="nav nav-pills justify-content-center mb-5" id="pills-tab" role="tablist"
+                style="border: 1px solid #1e3932; border-radius: 2rem;">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active rounded-pill px-5 py-2" id="pay-tab" data-bs-toggle="pill"
+                        data-bs-target="#pay" type="button" role="tab" aria-controls="pay" aria-selected="true"
+                        style="background-color: #00754a;">Pay at Store</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link rounded-pill px-5 py-2 text-dark" id="past-tab" data-bs-toggle="pill"
+                        data-bs-target="#past" type="button" role="tab" aria-controls="past" aria-selected="false">Past
+                        Transactions</button>
+                </li>
+            </ul>
+
+            <!-- Tab Content -->
+            <div class="tab-content" id="pills-tabContent">
+
+                <!-- Pay at Store Tab -->
+                <div class="tab-pane fade show active text-center" id="pay" role="tabpanel" aria-labelledby="pay-tab">
+                    <h5 class="fw-bold mb-4">Scan the Barcode and Pay at the Store</h5>
+                    <img src="https://barcode.tec-it.com/barcode.ashx?data=80000003268785&code=Code128&translate-esc=false"
+                        alt="Barcode" class="mb-2" style="max-width: 300px;">
+                    <p class="fw-semibold fs-6">8000 0003 2687 85</p>
+                </div>
+
+                <!-- Past Transactions Tab (Placeholder) -->
+                <div class="tab-pane fade" id="past" role="tabpanel" aria-labelledby="past-tab">
+                    <p class="text-center">No past transactions to show.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rewards Section -->
+    <section class="py-5" style="background-color: #f7f5f0;">
+        <div class="container">
+            <h4 class="fw-bold mb-4">You’ve earned 1 Reward</h4>
+
+            <div class="card border-0 shadow-sm" style="max-width: 720px;">
+                <div class="row g-0">
+                    <div class="col-md-8 p-4" style="background-color: #dff3ec;">
+                        <span class="badge bg-dark text-uppercase mb-2"><i
+                                class="fa-solid fa-star me-1 text-warning"></i> Reward</span>
+                        <h5 class="card-title fw-semibold">Registration Beverage ...</h5>
+                        <p class="mb-2">Get 10% off on a core tall beverage</p>
+                        <p class="text-success fw-bold small mb-4">EXPIRES ON 04/09/2025</p>
+
+                        <div class="d-flex align-items-center">
+                            <button class="btn btn-success rounded-pill px-4 me-3">Apply</button>
+                            <a href="#" class="text-decoration-underline fw-medium">Details</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4 d-flex align-items-end">
+                        <img src="https://www.starbucks.in/assets/icon/Mask%20Group.svg"
+                            alt="Reward Drink" class="img-fluid rounded-end">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="pt-5" style="background-color: #0e382c; color: white;">
+        <div class="container">
+
+            <div class="row pb-5">
+                <div class="col-md-2 mb-4 mb-md-0 d-flex align-items-start">
+                    <img src="https://www.starbucks.in/assets/icon/logo.png" alt="Starbucks Logo" style="width: 60px;">
+                </div>
+
+                <div class="col-md-2 mb-3">
+                    <h6 class="fw-bold mb-3">About Us</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Our Heritage</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Coffeehouse</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Our Company</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <h6 class="fw-bold mb-3">Responsibility</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Diversity</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Community</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Ethical Sourcing</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Environmental Stewardship</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Learn More</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-2 mb-3">
+                    <h6 class="fw-bold mb-3">Legal</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Disclaimer</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">FAQs</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Customer Service</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Delivery</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Loyalty Program Terms and
+                                Conditions</a>
+                        </li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Starbucks India Mobile App Terms of
+                                Use</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Starbucks® Rewards Program</a></li>
+                        <br>
+                        <li>Monsoon Menu LTO 10% Offer</li>
+                        <br>
+                        <li>Buy any 2 Food, Get 15% Off</li>
+                        <br>
+                        <li>Beverage Subscription</li>
+                        <br>
+                        <li>Free Tall Bev on Survey</li>
+                        <br>
+                        <li>Special 30% Off on Beverage</li>
+                        <br>
+                        <li>20% Off on Classic Combo Offer</li>
+                    </ul>
+                </div>
+            </div>
+
+
+
+            <div class="row pb-4 align-items-center">
+                <div class="col-md-6">
+                    <h6 class="fw-bold">SOCIAL MEDIA</h6>
+                    <div class="d-flex gap-3 mt-2">
+                        <a href="#"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/instagram-new.png"
+                                alt="Instagram" /></a>
+                        <a href="#"><img src="https://img.icons8.com/ios-filled/30/ffffff/facebook--v1.png"
+                                alt="Facebook" /></a>
+                        <a href="#"><img src="https://img.icons8.com/ios-filled/30/ffffff/twitterx--v1.png"
+                                alt="Twitter X" /></a>
+                    </div>
+
+                    <div class="mt-3">
+                        <a href="#"><img src="https://www.starbucks.in/assets/images/appstoreiOS.png" alt="App Store"
+                                style="height: 50px;"></a>
+                        <a href="#"><img src="https://www.starbucks.in/assets/images/appstoreAndroid.png"
+                                alt="Play Store" style="height: 50px;"></a>
+                    </div>
+                </div>
+            </div>
+
+            <hr style="border-color: #ffffff30;" />
+            <div class="d-flex flex-wrap justify-content-between align-items-center py-3">
+                <div class="d-flex flex-wrap gap-3 small">
+                    <a href="#" class="text-white text-decoration-none">Web Accessibility</a>
+                    <a href="#" class="text-white text-decoration-none">Privacy Statement</a>
+                    <a href="#" class="text-white text-decoration-none">Terms of Use</a>
+                    <a href="#" class="text-white text-decoration-none">Contact Us</a>
+                </div>
+                <div class="text-white small">
+                    © 2025 Starbucks Coffee Company. All rights reserved.
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

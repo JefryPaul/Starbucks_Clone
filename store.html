@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks Coffee Company</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+</head>
+
+<body>
+
+
+
+    <nav class="navbar navbar-expand-lg bg-white px-4 py-3 shadow-sm">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">
+                <img id="mainlogo" src="https://www.starbucks.in/assets/icon/logo.png" alt="Logo" width="40"
+                    height="40">
+            </a> 
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gift.html">Gift</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="order.html">Order</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pay.html">Pay</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Store</a>
+                    </li>
+                </ul>
+
+
+                <form class="d-flex me-3" role="search">
+                    <div class="input-group rounded-pill shadow-sm search-bar">
+                        <span class="input-group-text bg-white border-0">
+                            <img src="https://www.starbucks.in/assets/icon/search.svg" alt="Search" width="20">
+                        </span>
+                        <input type="search" class="form-control border-0"
+                            placeholder="Looking for something specific?" />
+                    </div>
+                </form>
+
+
+                <a href="#">
+                    <img id="userlogo" src="https://www.starbucks.in/assets/icon/account_thin.svg" alt="Profile"
+                        width="32" height="32">
+                </a>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <section class="py-5">
+        <div class="container-fluid">
+            <p class="mb-4 ps-4"><a href="#">Home</a> > <strong>Find A Store</strong></p>
+
+            <div class="row">
+
+                <!-- Left Column: Store List -->
+                <div class="col-lg-4 col-md-5 col-12 mb-4">
+                    <div class="bg-dark text-white p-4 rounded-3" style="height: 100%;">
+                        <!-- Search -->
+                        <div class="mb-4">
+                            <div class="input-group rounded-pill bg-white overflow-hidden">
+                                <input type="text" class="form-control border-0 px-3 py-2"
+                                    value="Thiruvananthapuram, Kerala, India" />
+                                <button class="btn btn-link text-dark pe-3"><i class="fas fa-times"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Nearby Results -->
+                        <h5 class="fw-semibold text-white mb-3">Nearby (2)</h5>
+
+                        <!-- Store Card 1 -->
+                        <div class="bg-light text-dark rounded-3 p-3 mb-4 shadow-sm">
+                            <div class="d-flex">
+                                <img src="https://tsbprods3.azureedge.net/Stores/Store_Image_Def.jpg"
+                                    class="rounded me-3" style="width: 80px; height: 80px;" alt="store">
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-1 fw-bold">Trivandrum diamond enclave</h6>
+                                    <p class="mb-0 small">4.36 kms away. <span
+                                            class="text-success fw-semibold">Open</span></p>
+                                    <div class="mt-2 d-flex align-items-center gap-2">
+                                        <i class="fas fa-wheelchair"></i>
+                                        <i class="fas fa-parking"></i>
+                                        <i class="fas fa-wifi"></i>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <small><i class="fas fa-car-side me-1"></i>13 mins drive</small>
+                                        <button class="btn btn-success rounded-pill px-3 py-1">Show Directions</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Store Card 2 -->
+                        <div class="bg-light text-dark rounded-3 p-3 shadow-sm">
+                            <div class="d-flex">
+                                <img src="https://tsbprods3.azureedge.net/Stores/Store_Image_Def.jpg"
+                                    class="rounded me-3" style="width: 80px; height: 80px;" alt="store">
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-1 fw-bold">LULU Mall Trivandrum</h6>
+                                    <p class="mb-0 small">5.90 kms away. <span
+                                            class="text-danger fw-semibold">Closed</span></p>
+                                    <div class="mt-2 d-flex align-items-center gap-2">
+                                        <i class="fas fa-utensils"></i>
+                                        <i class="fas fa-wheelchair"></i>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center mt-3">
+                                        <small><i class="fas fa-car-side me-1"></i>17 mins drive</small>
+                                        <button class="btn btn-success rounded-pill px-3 py-1">Show Directions</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Right Column: Map -->
+                <div class="col-lg-8 col-md-7 col-12">
+                    <div class="rounded-3 overflow-hidden shadow-sm" style="height: 100%;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3931.295620828002!2d76.9366373758743!3d8.524139696027024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05bbe5aa6cde25%3A0x9f8b5e15fc41aadc!2sThiruvananthapuram%2C%20Kerala!5e0!3m2!1sen!2sin!4v1690748018807!5m2!1sen!2sin"
+                            width="100%" height="600" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="pt-5" style="background-color: #0e382c; color: white;">
+        <div class="container">
+
+            <div class="row pb-5">
+                <div class="col-md-2 mb-4 mb-md-0 d-flex align-items-start">
+                    <img src="https://www.starbucks.in/assets/icon/logo.png" alt="Starbucks Logo" style="width: 60px;">
+                </div>
+
+                <div class="col-md-2 mb-3">
+                    <h6 class="fw-bold mb-3">About Us</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Our Heritage</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Coffeehouse</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Our Company</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <h6 class="fw-bold mb-3">Responsibility</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Diversity</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Community</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Ethical Sourcing</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Environmental Stewardship</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Learn More</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-2 mb-3">
+                    <h6 class="fw-bold mb-3">Legal</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Disclaimer</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">FAQs</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Customer Service</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Delivery</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Loyalty Program Terms and
+                                Conditions</a>
+                        </li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Starbucks India Mobile App Terms of
+                                Use</a></li>
+                        <br>
+                        <li><a href="#" class="text-white text-decoration-none">Starbucks® Rewards Program</a></li>
+                        <br>
+                        <li>Monsoon Menu LTO 10% Offer</li>
+                        <br>
+                        <li>Buy any 2 Food, Get 15% Off</li>
+                        <br>
+                        <li>Beverage Subscription</li>
+                        <br>
+                        <li>Free Tall Bev on Survey</li>
+                        <br>
+                        <li>Special 30% Off on Beverage</li>
+                        <br>
+                        <li>20% Off on Classic Combo Offer</li>
+                    </ul>
+                </div>
+            </div>
+
+
+
+            <div class="row pb-4 align-items-center">
+                <div class="col-md-6">
+                    <h6 class="fw-bold">SOCIAL MEDIA</h6>
+                    <div class="d-flex gap-3 mt-2">
+                        <a href="#"><img src="https://img.icons8.com/ios-glyphs/30/ffffff/instagram-new.png"
+                                alt="Instagram" /></a>
+                        <a href="#"><img src="https://img.icons8.com/ios-filled/30/ffffff/facebook--v1.png"
+                                alt="Facebook" /></a>
+                        <a href="#"><img src="https://img.icons8.com/ios-filled/30/ffffff/twitterx--v1.png"
+                                alt="Twitter X" /></a>
+                    </div>
+
+                    <div class="mt-3">
+                        <a href="#"><img src="https://www.starbucks.in/assets/images/appstoreiOS.png" alt="App Store"
+                                style="height: 50px;"></a>
+                        <a href="#"><img src="https://www.starbucks.in/assets/images/appstoreAndroid.png"
+                                alt="Play Store" style="height: 50px;"></a>
+                    </div>
+                </div>
+            </div>
+
+            <hr style="border-color: #ffffff30;" />
+            <div class="d-flex flex-wrap justify-content-between align-items-center py-3">
+                <div class="d-flex flex-wrap gap-3 small">
+                    <a href="#" class="text-white text-decoration-none">Web Accessibility</a>
+                    <a href="#" class="text-white text-decoration-none">Privacy Statement</a>
+                    <a href="#" class="text-white text-decoration-none">Terms of Use</a>
+                    <a href="#" class="text-white text-decoration-none">Contact Us</a>
+                </div>
+                <div class="text-white small">
+                    © 2025 Starbucks Coffee Company. All rights reserved.
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
